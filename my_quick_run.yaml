@@ -1,0 +1,24 @@
+# Example quick-run config for MP3 Crawler
+base_url: "https://mp3.zemra.org/"
+download_dir: "downloads/quick_run"
+max_depth: 6
+workers:
+  normal: 8
+  fast: 16
+  maximum: 24
+rate_limit:
+  enabled: true
+  requests_per_second: 6
+bandwidth:
+  max_speed_mbps: 3
+duplicate_detection:
+  enabled: true
+  algorithm: md5
+  action: skip
+queue_management:
+  enabled: true
+  queue_file: ".download_queue_quick.json"
+metadata:
+  enabled: true
+  save_metadata_db: true
+  metadata_db_file: ".metadata_quick.json"

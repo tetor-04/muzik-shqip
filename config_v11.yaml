@@ -1,0 +1,151 @@
+# MP3 Crawler Configuration File
+# Edit these settings to customize the crawler behavior
+
+# Website settings
+base_url: "https://mp3.zemra.org/"
+
+# Download settings
+download_dir: "downloads"
+max_depth: 10
+
+# Performance settings
+workers:
+  normal: 10      # Normal speed mode
+  fast: 20        # Fast speed mode
+  maximum: 30     # Maximum speed mode
+
+# Smart retry logic (v8.0)
+retry:
+  max_attempts: 3            # Default maximum retry attempts
+  base_delay: 1.0            # Base delay in seconds
+  max_delay: 60.0            # Maximum delay in seconds
+  exponential_base: 2        # Exponential backoff multiplier
+  jitter: true               # Add random jitter to delays (prevents thundering herd)
+  retry_on_errors: ["timeout", "connection", "rate_limit", "server_error"]
+  
+  # Per-error-type retry strategies
+  strategy:
+    timeout:
+      max_attempts: 5        # More retries for timeouts
+      base_delay: 2.0        # Longer initial delay
+    connection:
+      max_attempts: 5        # More retries for connection issues
+      base_delay: 1.0
+    rate_limit:
+      max_attempts: 3        # Fewer retries for rate limiting
+      base_delay: 10.0       # Much longer delay to respect limits
+    server_error:
+      max_attempts: 3
+      base_delay: 5.0
+    not_found:
+      max_attempts: 1        # Don't retry 404s
+      base_delay: 0
+
+# Rate limiting (to be respectful to the server)
+rate_limit:
+  enabled: false
+  requests_per_second: 5     # Maximum requests per second
+  delay_between_requests: 0.1 # Minimum delay in seconds
+
+# Bandwidth throttling (optional, set to 0 to disable)
+bandwidth:
+  max_speed_mbps: 0          # Maximum download speed in Mbps (0 = unlimited)
+  
+# Connection settings
+connection:
+  timeout: 30                # Request timeout in seconds
+  max_retries: 3             # Connection retry attempts
+  pool_connections: 10       # Connection pool size
+  pool_maxsize: 20          # Maximum pool size
+
+# Progress tracking
+progress:
+  save_interval: 10          # Save progress every N files
+  show_progress_bars: true   # Show tqdm progress bars
+  show_eta: true            # Show estimated time remaining
+
+# Logging
+logging:
+  level: "INFO"             # DEBUG, INFO, WARNING, ERROR
+  file: "mp3_crawler.log"
+  max_size_mb: 10           # Max log file size before rotation
+  backup_count: 3           # Number of backup log files
+
+# File handling
+files:
+  skip_existing: true        # Skip already downloaded files
+  verify_size: true          # Verify file size after download
+  cleanup_failed: true       # Delete incomplete files on failure
+
+# Duplicate detection (v6.0)
+duplicate_detection:
+  enabled: true              # Enable duplicate file detection
+  algorithm: "md5"           # Hash algorithm: 'md5' or 'sha256'
+  database_file: ".file_hashes.json"  # Database file for file hashes
+  action: "skip"             # Action for duplicates: 'skip', 'rename', or 'delete'
+  check_before_download: true  # Check for duplicates before downloading
+
+# Download queue management (v6.0)
+queue_management:
+  enabled: true              # Enable queue management features
+  queue_file: ".download_queue.json"  # Queue persistence file
+  allow_pause: true          # Allow pausing/resuming downloads
+  allow_priority: true       # Enable priority queue support
+  save_queue_on_exit: true   # Save queue state on exit
+
+# Metadata extraction and tagging (v7.0)
+metadata:
+  enabled: true              # Enable metadata extraction
+  extract_tags: true         # Extract ID3 tags from MP3 files
+  auto_organize: false       # Organize files by Artist/Album folders
+  organize_pattern: "{artist}/{album}/{title}"  # Organization pattern
+  fix_encoding: true         # Fix common encoding issues in tags
+  add_missing_tags: true     # Attempt to add missing tags
+  use_filename_as_fallback: true  # Use filename as title if tag missing
+  save_metadata_db: true     # Save metadata database for quick lookups
+  metadata_db_file: ".metadata.json"  # Metadata database file
+
+# Advanced filtering (v9.0)
+filters:
+  enabled: true              # Enable filtering
+  
+  # File size filters
+  file_size:
+    min_mb: 0                # Minimum file size in MB (0 = no limit)
+    max_mb: 0                # Maximum file size in MB (0 = no limit)
+  
+  # Filename pattern filters (glob patterns like *.mp3, *remix*)
+  filename_patterns:
+    include: []              # Only download files matching these patterns (empty = all)
+    exclude: []              # Skip files matching these patterns
+    # Example: exclude: ["*remix*", "*cover*", "*instrumental*"]
+  
+  # Regular expression filters (more powerful than patterns)
+  regex_patterns:
+    include: []              # Only download files matching these regex (empty = all)
+    exclude: []              # Skip files matching these regex
+    # Example: exclude: ["(?i)remix", "(?i)cover", "(?i)instrumental"]
+  
+  # Metadata-based filters (requires metadata extraction enabled)
+  metadata_filters:
+    artists: []              # Only download from these artists (empty = all)
+    # Example: artists: ["Adelina", "2TON"]
+    genres: []               # Only download these genres (empty = all)
+    years:
+      min: 0                 # Minimum year (0 = no limit)
+      max: 0                 # Maximum year (0 = no limit)
+      # Example: min: 2020, max: 2025 (only 2020-2025)
+
+# Database integration (v10.0)
+database:
+  enabled: true              # Enable SQLite database
+  db_file: "mp3_crawler.db"  # Database file path
+  backup_interval: 100       # Backup database every N operations
+  auto_vacuum: true          # Automatically reclaim unused space
+
+# Enhanced Progress Reporting (v11.0)
+progress:
+  enabled: true              # Enable real-time progress tracking
+  history_size: 100          # Number of samples to keep in history
+  update_interval: 1.0       # Minimum seconds between updates
+
