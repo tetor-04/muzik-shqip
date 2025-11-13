@@ -23213,3 +23213,76 @@
 2025-11-11 10:11:42,221 - INFO - Downloaded: Xhemil Saliu - Pare Pare 2015.mp3 (3.40 MB)
 2025-11-11 10:11:42,258 - INFO - Downloaded: Zyber Avdiu - kush po ec rreth meje 2015.mp3 (3.78 MB)
 2025-11-11 10:11:43,098 - INFO - Downloaded: Xhemil Saliu - Zemer e Shpirt 2015.mp3 (3.55 MB)
+2025-11-13 14:41:53,467 - INFO - Loaded configuration from config.yaml
+2025-11-13 14:42:07,846 - INFO - Loaded configuration from config.yaml
+2025-11-13 14:42:07,851 - INFO - Loaded metadata for 5 files
+2025-11-13 14:42:07,870 - INFO - Database initialized: mp3_crawler.db
+2025-11-13 14:43:32,014 - INFO - [Depth 0] Crawling: https://mp3.zemra.org/Valle-Dasmash/
+2025-11-13 14:43:32,144 - INFO - Found: 21 subdirs, 0 MP3 files
+2025-11-13 14:43:32,145 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Adi Sybardhi ft. Albert Sula - Serum
+2025-11-13 14:43:32,147 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Ferus Mustafov - Cocek
+2025-11-13 14:43:32,147 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Ferus Mustafov - Cunovo
+2025-11-13 14:43:32,148 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Ferus Mustafov - Gajda
+2025-11-13 14:43:32,149 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Gajda e gzimit
+2025-11-13 14:43:32,150 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Valle Dasmash Vallja E Gajdes Valle Burrash
+2025-11-13 14:43:32,151 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Valle E Rond
+2025-11-13 14:43:32,153 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Valle KOBRA
+2025-11-13 14:43:32,154 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Valle dasmash zeri i llapit
+2025-11-13 14:43:32,155 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Valle shqip 10 min
+2025-11-13 14:43:32,235 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:32,891 - INFO - Downloaded: Adi Sybardhi ft. Albert Sula - Serum.mp3 (4.88 MB)
+2025-11-13 14:43:32,896 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja E Tropojes - Origjinale 2009
+2025-11-13 14:43:32,973 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,050 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,066 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,104 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,125 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,178 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,234 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,248 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,258 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,270 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:33,785 - INFO - Downloaded: Valle E Rond.mp3 (3.33 MB)
+2025-11-13 14:43:33,799 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Bujanovcit
+2025-11-13 14:43:33,961 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:34,650 - INFO - Downloaded: Valle KOBRA.mp3 (2.42 MB)
+2025-11-13 14:43:34,652 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Dibres
+2025-11-13 14:43:34,906 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:35,205 - INFO - Downloaded: Vallja e Bujanovcit.mp3 (3.74 MB)
+2025-11-13 14:43:35,210 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Gajdes
+2025-11-13 14:43:35,458 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:36,342 - INFO - Downloaded: Vallja E Tropojes - Origjinale 2009.mp3 (4.29 MB)
+2025-11-13 14:43:36,346 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Gostivarit - Rushan Bexheti
+2025-11-13 14:43:36,360 - INFO - Downloaded: Ferus Mustafov - Cunovo.mp3 (6.54 MB)
+2025-11-13 14:43:36,362 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Katjushkes
+2025-11-13 14:43:36,443 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:36,472 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:36,735 - INFO - Downloaded: Vallja e Dibres.mp3 (3.73 MB)
+2025-11-13 14:43:36,738 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Kuksit
+2025-11-13 14:43:36,793 - INFO - Downloaded: Valle dasmash zeri i llapit.mp3 (5.50 MB)
+2025-11-13 14:43:36,795 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Rugoves - Shota
+2025-11-13 14:43:36,903 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:36,932 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:37,375 - INFO - Downloaded: Vallja e Katjushkes.mp3 (2.05 MB)
+2025-11-13 14:43:37,380 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e Shqipes - Grupi Dardania
+2025-11-13 14:43:37,564 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:37,837 - INFO - Downloaded: Vallja e Kuksit.mp3 (1.16 MB)
+2025-11-13 14:43:37,838 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vallja e rende e Gajdes
+2025-11-13 14:43:37,856 - INFO - Downloaded: Gajda e gzimit.mp3 (4.96 MB)
+2025-11-13 14:43:37,859 - INFO -   [Depth 1] Crawling: https://mp3.zemra.org/Valle-Dasmash/?dir=./Vellezerit Aliu - Vallja e Gajdes
+2025-11-13 14:43:37,962 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:38,069 - INFO - Downloaded: Ferus Mustafov - Cocek.mp3 (4.36 MB)
+2025-11-13 14:43:38,306 - INFO -   Found: 0 subdirs, 1 MP3 file
+2025-11-13 14:43:38,722 - INFO - Downloaded: Vallja e Gajdes.mp3 (4.84 MB)
+2025-11-13 14:43:39,042 - INFO - Downloaded: Vallja e Rugoves - Shota.mp3 (3.58 MB)
+2025-11-13 14:43:39,768 - INFO - Downloaded: Vallja e Shqipes - Grupi Dardania.mp3 (3.61 MB)
+2025-11-13 14:43:39,786 - INFO - Downloaded: Valle Dasmash Vallja E Gajdes Valle Burrash.mp3 (6.13 MB)
+2025-11-13 14:43:40,208 - INFO - Downloaded: Ferus Mustafov - Gajda.mp3 (9.50 MB)
+2025-11-13 14:43:40,514 - INFO - Downloaded: Vallja e Gostivarit - Rushan Bexheti.mp3 (6.07 MB)
+2025-11-13 14:43:40,888 - INFO - Downloaded: Vallja e rende e Gajdes.mp3 (5.19 MB)
+2025-11-13 14:43:40,895 - INFO - Downloaded: Vellezerit Aliu - Vallja e Gajdes.mp3 (8.15 MB)
+2025-11-13 14:43:41,426 - INFO - Downloaded: Valle shqip 10 min.mp3 (9.06 MB)
+2025-11-13 14:59:04,243 - INFO - Loaded configuration from config.yaml
+2025-11-13 14:59:15,920 - INFO - Loaded configuration from config.yaml
+2025-11-13 14:59:15,964 - INFO - Loaded metadata for 5 files
+2025-11-13 14:59:15,980 - INFO - Database initialized: mp3_crawler.db

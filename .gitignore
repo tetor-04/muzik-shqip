@@ -1,0 +1,39 @@
+# Python virtualenv
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Downloads and generated media
+downloads/
+
+# Database files
+*.db
+*.db.backup
+
+# Local metadata and hash databases
+.metadata.json
+.file_hashes.json
+.download_queue.json
+
+# Logs
+*.log
+
+# Archive folder (historical versions)
+archive/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
